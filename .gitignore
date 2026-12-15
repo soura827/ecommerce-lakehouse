@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
+*.log
+# Project data
+data/raw/
+# Customer data
+data/customers.csv
